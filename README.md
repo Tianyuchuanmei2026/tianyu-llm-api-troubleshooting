@@ -46,9 +46,10 @@
 
 相关实测数据与对比表：
 
+- [AI 月卡会员 vs 按量 API 盈亏计算器（免登录即点即算）](https://one.tianyuxuezhang.com/guides/ai-subscription-vs-api-cost-calculator)
 - [多模型 API Token 成本路由与省钱方案](https://one.tianyuxuezhang.com/guides/multi-model-api-token-cost-routing-guide)
 - [15 款主力模型近 7 天真实成功率与中位耗时看板](https://one.tianyuxuezhang.com/model/)
-- [全部 20 篇 AI 开发与排错专题总索引](https://one.tianyuxuezhang.com/guides/)
+- [全部 21 篇 AI 开发与排错专题总索引](https://one.tianyuxuezhang.com/guides/)
 
 ---
 
